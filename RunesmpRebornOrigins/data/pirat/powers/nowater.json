@@ -1,0 +1,18 @@
+{
+  "name": "The sea loves you so much wow",
+  "description": "bro's a priate",
+  "type": "origins:action_over_time",
+	"entity_action": {
+		"type": "origins:apply_effect",
+		"effects": [
+		  {
+			"id": "minecraft:conduit_power",
+			"show_particles": false
+		  },
+		  {
+			  "id": "minecraft:dolphins_grace",
+			  "show_particles": false
+		  }
+		]
+	  }
+}

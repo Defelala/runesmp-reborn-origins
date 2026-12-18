@@ -1,0 +1,15 @@
+{
+	"powers": [
+		"pirat:goldwakeup",
+		"pirat:lowertrades",
+		"pirat:nowater",
+		"origins:water_vision"
+	],
+	"icon": {
+		"id": "minecraft:spyglass"
+	},
+	"order": 10,
+	"impact": 1,
+	"name": "Pirate Captain",
+	"description": "and they were crew mates..."
+}

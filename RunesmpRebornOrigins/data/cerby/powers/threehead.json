@@ -1,0 +1,11 @@
+{
+	"type": "origins:attribute",
+	"name": "Double The Heads",
+	"description": "Two heads equals more health!",
+	"modifier": {
+		"id": "*.*",
+		"attribute": "minecraft:generic.max_health",
+		"operation": "add_multiplied_total",
+		"amount": 0.2
+	}
+}
