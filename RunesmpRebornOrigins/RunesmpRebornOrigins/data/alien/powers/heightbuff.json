@@ -1,0 +1,22 @@
+{
+	"type": "origins:conditioned_attribute",
+	"hidden":  true,
+	"tick_rate": 1,
+	"modifier": {
+		"attribute": "minecraft:generic.max_health",
+		"id": "minecraft:generic.max_health",
+		"operation": "add_value",
+		"amount": 4
+	},
+	"condition": {
+		"type": "origins:distance_from_coordinates",
+		"offset": {
+			"y": 0
+		},
+		"ignore_x": true,
+		"ignore_z": true,
+		"comparison": ">=",
+		"compare_to": 150
+	}
+	
+}

@@ -1,0 +1,13 @@
+{
+	"type": "origins:action_when_damage_taken",
+	"name": "Void Immunity",
+	"description": "Since you're definitely not from space, you're definitely not immune to void damage! Definitely.",
+	"entity_action": {
+		"type": "origins:execute_command",
+		"command": "effect give @s minecraft:levitation 3 50 true"
+	},
+	"damage_condition": {
+		"type": "origins:in_tag",
+		"tag": "minecraft:always_most_significant_fall"
+	}
+}

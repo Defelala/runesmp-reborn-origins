@@ -1,0 +1,21 @@
+{
+	"powers": [
+		"alien:grayeffect",
+		"alien:doublegrayeffect",
+		"origins:climbing",
+		"origins:fragile",
+		"origins:fall_immunity",
+		"origins:cat_vision",
+		"alien:size",
+		"alien:launched",
+		"alien:novoid",
+		"alien:heightbuff"
+	],
+	"icon": {
+		"id": "minecraft:reinforced_deepslate"
+	},
+	"order": 10,
+	"impact": 2,
+	"name": "'Normal' Raccoon",
+	"description": "Everything is completely and totally normal about this raccoon. Yep. Nothing strange At All!"
+}

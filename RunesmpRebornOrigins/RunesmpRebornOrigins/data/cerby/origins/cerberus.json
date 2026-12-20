@@ -1,0 +1,20 @@
+{
+	"powers": [
+		"origins:carnivore",
+		"cerby:cannibal",
+		"cerby:wings",
+		"cerby:threehead",
+		"cerby:defeeffect",
+		"cerby:soulyspeed",
+		"cerby:firedamageincreased",
+		"cerby:size",
+		"cerby:supercoolglowy"
+	],
+	"icon": {
+		"id": "minecraft:bone"
+	},
+	"order": 10,
+	"impact": 2,
+	"name": "Cerberus 1.0",
+	"description": "Everyone's favorite two headed Cerberus!"
+}
