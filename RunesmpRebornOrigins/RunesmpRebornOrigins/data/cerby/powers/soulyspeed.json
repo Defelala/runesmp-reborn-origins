@@ -1,9 +1,0 @@
-{
-	"type": "origins:modify_enchantment_level",
-	"hidden": true,
-	"enchantment": "minecraft:soul_speed",
-	"modifier": {
-		"operation": "set_base",
-		"amount": 2
-	}
-}

@@ -1,7 +1,0 @@
-{
-    "type": "origins:toggle",
-    "name": "Possession",
-    "description": "Be possessed by a cat, or turn back into an elf.",
-    "active_by_default": false,
-    "key": "key.origins.primary_active"
-}
