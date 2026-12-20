@@ -1,0 +1,75 @@
+{
+    "type": "origins:multiple",
+    "name": "Cat",
+    "description": "While possessed, you run faster and jump higher, but you can no longer see in the dark.",
+    "speed": {
+        "type": "origins:action_over_time",
+        "interval": 1,
+        "rising_action": {
+            "type": "origins:execute_command",
+            "command": "scale set pehkui:motion 2.5 @s"
+        },
+        "falling_action": {
+            "type": "origins:execute_command",
+            "command": "scale reset pehkui:motion @s"
+        },
+        "condition": {
+            "type": "origins:power_active",
+            "power": "ctelf:toggle"
+        }
+    },
+    "color": {
+        "type": "origins:model_color",
+        "red": 1.0,
+        "green": 0.6,
+        "blue": 0.6,
+        "alpha": 0.8,
+        "condition": {
+            "type": "origins:power_actiSve",
+            "power": "ctelf:toggle"
+        }
+    },
+    "particles": {
+        "type": "origins:particle",
+        "particle": "minecraft:flame",
+        "count": 2,
+        "frequency": 10,
+        "condition": {
+            "type": "origins:power_active",
+            "power": "ctelf:toggle"
+        }
+    },
+    "vignette": {
+        "type": "origins:overlay",
+        "texture": "minecraft:textures/misc/vignette.png",
+        "strength": 1.0,
+        "red": 0.3,
+        "green": 0.0,
+        "blue": 0.0,
+        "draw_mode": "nausea",
+        "draw_phase": "below_hud",
+        "visible_in_third_person": true,
+        "condition": {
+            "type": "origins:power_active",
+            "power": "ctelf:toggle"
+        }
+    },
+    "hunger": {
+        "type": "origins:action_over_time",
+        "interval": 20,
+        "entity_action": {
+            "type": "origins:apply_effect",
+            "effect": {
+                "effect": "minecraft:hunger",
+                "duration": 40,
+                "amplifier": 3,
+                "show_particles": false,
+                "show_icon": true
+            }
+        },
+        "condition": {
+            "type": "origins:power_active",
+            "power": "ctelf:toggle"
+        }
+    }
+}

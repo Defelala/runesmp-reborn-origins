@@ -1,0 +1,30 @@
+{
+    "type": "origins:multiple",
+    "name": "Elf",
+    "description": "While in your elf form, you move 20% faster and can see in the dark.",
+    "speed": {
+        "type": "origins:conditioned_attribute",
+        "modifier": {
+            "id": "ctelf:elf_speed",
+            "name": "Elf Speed",
+            "attribute": "minecraft:generic.movement_speed",
+            "operation": "multiply_total",
+            "value": 0.2
+        },
+        "tick_rate": 5,
+        "condition": {
+            "type": "origins:power_active",
+            "power": "ctelf:toggle",
+            "inverted": true
+        }
+    },
+    "vision": {
+        "type": "origins:night_vision",
+        "strength": 1.0,
+        "condition": {
+            "type": "origins:power_active",
+            "power": "ctelf:toggle",
+            "inverted": true
+        }
+    }
+}
