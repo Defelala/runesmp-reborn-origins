@@ -1,12 +1,11 @@
 {
-	"type": "origins:active_self",
-	"name": "Floaty Nation",
-	"description": "Float around a bit!",
-	"key": "key.origins.secondary_active",
-	"entity_action": {
-		"type": "origins:execute_command",
-		"command": "effect give @s minecraft:levitation 5 2 true"
-		}
-	},
-	"cooldown": 100
+    "type": "origins:active_self",
+    "name": "Floaty Nation",
+    "description": "Float around a bit!",
+    "key": "key.origins.secondary_active",
+    "entity_action": {
+        "type": "origins:execute_command",
+        "command": "effect give @s minecraft:levitation 5 2 true"
+    },
+    "cooldown": 100
 }
