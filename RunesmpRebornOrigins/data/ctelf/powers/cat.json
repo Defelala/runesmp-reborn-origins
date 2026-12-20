@@ -1,7 +1,7 @@
 {
     "type": "origins:multiple",
     "name": "Cat",
-    "description": "While possessed, you run faster and jump higher, but you can no longer see in the dark.",
+    "description": "While possessed, you run faster and jump higher, but you have hunger 4 and can no longer see in the dark.",
     "speed": {
         "type": "origins:action_over_time",
         "interval": 1,
@@ -25,7 +25,7 @@
         "blue": 0.6,
         "alpha": 0.8,
         "condition": {
-            "type": "origins:power_actiSve",
+            "type": "origins:power_active",
             "power": "ctelf:toggle"
         }
     },
